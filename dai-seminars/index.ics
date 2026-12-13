@@ -38,6 +38,41 @@ ORGANIZER;CN="IVE PTA":mailto:dinamici.org@gmail.com
 
 
 SUMMARY:DAI Seminar
+DESCRIPTION:Claudio Bonanno 'Entropy methods for randomly perturbed time series' - Andrea Scarciglia 'The Noise Within: Informative Randomness in Physiological Systems'
+UID:2026-12-11 10:39:00 +0000 UTC@dinamici.org
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTAMP:20261211T103900
+
+DTSTART:20261216T160000
+
+
+DTEND:20261216T180000
+
+LOCATION:TBD
+URL:https://www.dinamici.org/dai-seminars/2026-12-bonanno-scarciglia/
+
+
+END:VEVENT
+BEGIN:VEVENT
+ORGANIZER;CN="IVE PTA":mailto:dinamici.org@gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SUMMARY:DAI Seminar
 DESCRIPTION:Anna Florio 'Billiard dynamics, between integrability and chaos' - Corentin Fierobe 'Rigidity under deformations of symmetric billiard tables close to ellipses'
 UID:2026-09-22 10:39:00 +0000 UTC@dinamici.org
 SEQUENCE:0
