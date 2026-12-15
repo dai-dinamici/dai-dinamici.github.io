@@ -2,7 +2,7 @@
 affiliation = ["Università di Pisa","Università di Pisa"]
 categories = ["dai-seminar"] 
 date = "2026-12-11 10:39:00"
-zoom = "."
+zoom = "https://unibo.zoom.us/j/64456837718?pwd=gDm9Br7aETHhtmlPXbjCbDY3QdESof.1"
 outputs = ["HTML", "Calendar"] 
 seminar = ["Entropy methods for randomly perturbed time series", "The Noise Within: Informative Randomness in Physiological Systems"] 
 speaker = ["Claudio Bonanno", "Andrea Scarciglia"] 
